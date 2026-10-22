@@ -25,8 +25,6 @@ There's also a new shortcut mode where Blender's shortcuts keep working while a 
 
 Check the list of new features and improvements (full changelog at the bottom).
 
-<video controls="" src="/media/projects/pixel-art-studio/changelogs/v1.4.0/pixel-art-studio-v1.4.0.mp4"></video>
-
 {% projectLinks %}
 
 {% toc %}
@@ -39,7 +37,7 @@ It's not only the brush: any tool, _Add Layer_, _Select All_, a paste, _Import P
 
 Things that only read the texture (eyedropper, hovering, unwrapping, exporting, saving) never make a canvas, so your texture stays untouched until you actually paint it.
 
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-01-paint-right-away.gif)
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-3-03-zero-setup-existing-models.gif)
 
 ## Quick Setup: preview and experiment pixel sizes (texel densities)
 
@@ -54,7 +52,7 @@ For a model without a texture, there's a new big _Setup_ button at the top of th
 
 And you can click another object while Quick Setup is open to try with the other object, at the same density, so you can compare the parts of a model.
 
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-02-quick-setup.gif)
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-1-01-quick-setup.gif)
 
 ## Try Pixel Densities
 
@@ -66,7 +64,11 @@ For a model that has a texture, _Try Pixel Densities_ (in the _Pixel Density_ pa
 
 When the model's pixel size is different from the scene's density, the _Try Pixel Densities_ button turns orange, so you know there's something to look at.
 
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-03-try-pixel-densities.gif)
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-2-02-experiment-densities.gif)
+
+It works on models made of many objects too, like a rig: click another part while it's open and that part is tried, at the same density.
+
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-4-04-preview-densities-existing-models.gif)
 
 ## Preview UVs before changing anything
 
@@ -77,8 +79,6 @@ _Preview UVs_ in Quick Setup and Try Pixel Densities has 2 options:
 With the _Quick Unwrap_ box ticked, _Create Texture_ and _Apply New Density_ give the model the new UVs, and with _Keep my painting_ the painting is carried onto the new UVs. The texture size follows the layout too.
 
 There's also a new eye button beside _Quick Unwrap Model_ (in the _UV_ panel), which opens this preview directly: try UV unwrapping and pixel sizes without changing your model and texture.
-
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-04-preview-uvs.gif)
 
 ## Shortcuts alongside Blender
 
@@ -100,13 +100,11 @@ The first time you activate a tool, Pixel Art Studio asks which mode you want. Y
 
 [All the shortcuts of both modes](https://pardalltools.github.io/pixel-art-studio-docs/shortcuts.html).
 
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-05-shortcut-modes.gif)
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-6-06-shortcut-presets.gif)
 
 ## Tools Popup without a tool active
 
 With _Alongside Blender_, press D over the 3D Viewport or the Image Editor, even with no Pixel Art Studio tool active, and the Tools Popup opens at the mouse position: tools, brush size, colors and brushes and patterns.
-
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-06-tools-popup.gif)
 
 ## Paint models made of many objects
 
@@ -122,7 +120,7 @@ New _Texture Dilation_ in the _Layer Extras_ panel (inspired by Photopea's Textu
 - _Crop_: throws away the painted texels on the edges first, and fills them again from further in (good for edges that came out blurry or dark).
 - A live preview while the dialog is open, and only the selected texels are filled when there's a selection.
 
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-08-texture-dilation.gif)
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-5-05-dilation.gif)
 
 ## Export the whole texture as PNG
 
@@ -133,8 +131,6 @@ _Export PNG_ (in _Layer Extras_) now asks what to export: _Export Layer_ (or _Ex
 Models imported often have their faces split: the faces only touch each other, their corners are not joined in the mesh. _Keep UVs Together (Join)_ now notices that and asks: weld the corners (and the faces become one group, one UV island) or keep them as is. The shading is kept the same either way.
 
 The _Stacked Faces_ and _Joined Faces_ lists also have a new trash button to remove all groups at once (it asks first), and removing a group now selects the next one in the list.
-
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-09-keep-together-weld.gif)
 
 ## Important undo fix
 
