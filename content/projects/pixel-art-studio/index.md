@@ -71,7 +71,6 @@ Not only it has tools with pixel line handling algorithms, it solves one of the 
   - `Stack UVs`: paint one face and see it on all of them (barrel staves, cylinder sides, crate planks).
   - `Keep UVs Together (Join)`: curved parts stay one clean island.
   - Several meshes on the same texture are unwrapped together, in one packed layout with no overlaps.
-  - Every face gets its own island unless you stack or join faces, so for organic models you may still want to unwrap the UVs by hand (Pixel Art Studio's density tools work on top of your own layout).
 
 - **Density Zones** (*optional*): assign and manage texel density values per face, allowing for **uniform pixel size across the whole mesh or different pixel sizes per face**.
 
@@ -222,8 +221,6 @@ Every drawing, selection and layer tool works in the **3D Viewport and in the Im
   - **Color coded groups** of stacked and joined faces, lit under the mouse in the 3D Viewport and in the UV Editor.
   - Flip UV islands, snap UVs to pixels, keep pinned UVs, and margins measured in pixels.
   - Lists of the stacked and joined groups, with a trash button to remove them all at once.
-
-  > **Note:** Every face gets its own island unless you stack or join faces. For organic models you may still want to unwrap the UVs by hand, and then use Pixel Art Studio's density tools on top of your own layout.
 
 - **Density Zones** (*optional, advanced*, multiple pixel sizes per model):
 
