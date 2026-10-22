@@ -1,6 +1,6 @@
 ---
 layout: "layouts/project-log.njk"
-title: "Pixel Art Studio v1.4.0: open your model and paint, Quick Setup, shortcuts alongside Blender and more!"
+title: "Pixel Art Studio v1.4.0: Quick Setup, paint existing models right away, shortcuts alongside Blender and more!"
 date: "2026-10-22T09:00:00.000Z"
 type: "project-log"
 draft: true
@@ -11,17 +11,17 @@ tools: ["Blender", "Aseprite"]
 tags: ["N64", "PS1", "Blender", "Aseprite", "Plugin", "Tools", "Pixel Art", "Gamedev", "Texturing", "Texture", "Texture Painting"]
 featuredImage: "/media/projects/pixel-art-studio/changelogs/v1.2.0/pixel-art-studio-1.2.0-cover.png"
 featuredImageThumb: "/media/projects/pixel-art-studio/changelogs/v1.2.0/pixel-art-studio-1.2.0-cover-thumb.jpg"
-metaDescription: "Pixel Art Studio for Blender v1.4.0: open your model and paint right away, Quick Setup to try pixel sizes live on the model, shortcuts alongside Blender's, Texture Dilation and much more."
+metaDescription: "Pixel Art Studio for Blender v1.4.0: paint on existing models without setup, Quick Setup to try texel densities (pixel sizes) live on the model, shortcuts alongside Blender's, Texture Dilation and much more."
 ---
 
-Open your model and paint right away, Quick Setup to see pixel sizes on the model before choosing one, Try Pixel Densities without losing your painting, UV previews, shortcuts that live alongside Blender's, the Tools Popup anywhere, painting models made of many objects, Texture Dilation, and much more!
+Open an existing or old models and paint right away without doing any kind of setup, Quick Setup to preview pixel sizes, UVs and textures, Try Pixel Densities without losing your painting, UV previews, shortcuts that live alongside Blender's actions, Tools Popup anywhere, painting models made of many objects, Texture Dilation, and much more!
 
-Pixel Art Studio is used by more than 2000 people now, and the most common frustration was the setup, specially pixel sizes (texel densities): which density to choose, which button to click first, what happens with the texture when you change your mind. So v1.4.0 is all about getting started:
+Pixel Art Studio is used by more than 2000 people now, and the most common frustration was the setup, specially pixel sizes (texel densities): which density to choose, which button to click first, what happens with the texture when you change your mind, etc? So v1.4.0 is called "FRUSTRATION FREE" and it is all about getting started:
 - **A model that already has UVs and a texture**: no setup at all. Click a tool and paint.
-- **A model without a texture** (or a new model): click the big _Setup_ button, see the pixel sizes live on the model, then _Create Texture_.
-- **Changed your mind about the pixel size?** _Try Pixel Densities_ shows the other sizes on the model, and your painting is kept when you apply one.
+- **A model without a texture** (or a new model): click the big _Setup_ button, experiment and preview pixel sizes (texel densities) live on the model, then _Create Texture_.
+- **Changed your mind about the pixel size?** _Try Pixel Densities_ shows the other pixel sizes on the model.
 
-There's also a new shortcut mode where Blender's shortcuts keep working while a Pixel Art Studio tool is active, and it's the new default.
+There's also a new shortcut mode where Blender's shortcuts keep working while a Pixel Art Studio tool is active, and it's the new default, you don't have to activate and de-active Pixel Art Studio tools all the time anymore.
 
 Check the list of new features and improvements (full changelog at the bottom).
 
@@ -33,40 +33,38 @@ Check the list of new features and improvements (full changelog at the bottom).
 
 ## Open your model and paint
 
-_Make Canvas_ is gone. If your model already has UVs and a texture, just click a tool and paint. The first stroke turns the texture into a Pixel Art Studio canvas (with layers), using your UVs and your texture as they are.
+_Make Canvas_ is gone. If your model already has UVs and a texture, just click a tool and paint. The first stroke turns the texture into a Pixel Art Studio canvas (with layers), using your UVs and your textures.
 
-It's not only the brush: any tool, _Add Layer_, _Select All_, a paste, _Import PNG_, etc, they all make the canvas on the first use. And the canvas is its own undo step, so CTRL+Z takes back the stroke, and a second CTRL+Z gives you the plain texture back, exactly as it was (and its file too).
+It's not only the brush: any tool, _Add Layer_, _Select All_, a paste, _Import PNG_, etc, they all automatically make the canvas on the first use, so no setup steps required from you.
 
-Pixel Art Studio paints the color texture of the material (the one connected to Base Color or Emission, including inside node groups and Mix nodes), and leaves normal and roughness maps alone. Only that texture is set to _Closest_. If a mesh has more than one color texture, the _Paint On_ row (in the _Setup_ panel) lists all of them, so you can choose which one to paint.
-
-Things that only read the texture (the eyedropper, hovering, unwrapping, exporting, saving) never make a canvas, so your texture stays untouched until you actually paint it.
+Things that only read the texture (eyedropper, hovering, unwrapping, exporting, saving) never make a canvas, so your texture stays untouched until you actually paint it.
 
 ![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-01-paint-right-away.gif)
 
-## Quick Setup: see the pixel size on the model before choosing it
+## Quick Setup: preview and experiment pixel sizes (texel densities)
 
-For a model without a texture, there's a new big _Setup_ button at the top of the panel (and a click on the model with any tool does the same). It opens _Quick Setup_:
-- The 3D Viewport is maximized and cleaned up, the model framed, and the pixel grid is drawn live on the model, at the density you are trying.
-- Click any preset (_Low_, _Medium_, _High_, _Very High_ and your own presets) or type your own number (_Custom px/m_). CTRL+Mouse Wheel goes through the presets, CTRL+Z goes back to the density tried before.
-- The sidebar says what 1 pixel is in real world units, how many pixels 1 metre has, and the texture size the model needs at that density.
-- Preview with the PICO-8 grid, a checker, a color grid or a UV grid.
+For a model without a texture, there's a new big _Setup_ button at the top of the panel. It opens _Quick Setup_:
+- A focused 3D viewport with model framed, with the pixel grid texture drawn live on the model, at the density you are trying.
+- Click any preset (_Low_, _Medium_, _High_, _Very High_ and your own presets) or type any number (_Custom px/m_). CTRL+Mouse Wheel goes through the presets, CTRL+Z goes back to the density tried before.
+- The sidebar says what 1 pixel is in real world units, how many pixels 1 meter has, and the texture size the model needs at that density.
+- Preview with Pixel Art Studio's signature grid (with the PICO-8 palette), a checker, a color grid or a UV grid.
 - _Isolate Selected_ (or NUMPAD /) shows only the selected objects.
-- Navigation keeps working normally (orbit, pan, zoom), and nothing goes into the undo history while you try.
+- Navigation keeps working normally (orbit, pan, zoom).
 - Click _Next_, then _Create Texture_: the texture at the size needed, the material, the UVs at that pixel size, and _Setup Viewport_. Everything in one undo step.
 
-And if you click another object while Quick Setup is open, it becomes the model being tried, at the same density, so you can compare the parts of a model.
+And you can click another object while Quick Setup is open to try with the other object, at the same density, so you can compare the parts of a model.
 
 ![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-02-quick-setup.gif)
 
-## Try Pixel Densities (and keep your painting)
+## Try Pixel Densities
 
 For a model that has a texture, _Try Pixel Densities_ (in the _Pixel Density_ panel) opens the same mode:
 - _Current Density_ goes back to the density the model has now.
-- _Current Texture_ previews the model's own texture at the new pixel size, the way it's going to be scaled.
+- _Current Texture_ previews the model's own texture at the new pixel size, and the way it's going to be scaled.
 - _Apply New Density_ applies it. If the texture is painted, it asks first: _Keep my painting_ (every layer is scaled to the new pixel size, the painting stays where it is on the model) or _Start with a blank texture_. When the new density scales the painting unevenly, it suggests the nearest densities that scale exactly.
-- One CTRL+Z brings everything back.
+- CTRL+Z to undo works.
 
-When the model's pixel size is different from the scene's density, the _Try Pixel Densities_ button turns orange, so you know there's something to look at. And _Setup Viewport_ is never red anymore: it changes your scene settings, and you don't need it to paint (_Apply Texel Density (needed)_ is the one that turns red now).
+When the model's pixel size is different from the scene's density, the _Try Pixel Densities_ button turns orange, so you know there's something to look at.
 
 ![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-03-try-pixel-densities.gif)
 
@@ -85,7 +83,7 @@ There's also a new eye button beside _Quick Unwrap Model_ (in the _UV_ panel), w
 ## Shortcuts alongside Blender
 
 Pixel Art Studio's shortcuts now have 2 modes:
-- _Alongside Blender_ (the new default): Blender's shortcuts (G, S, R, TAB, etc) keep working while a Pixel Art Studio tool is active. Pixel Art Studio uses only key combinations Blender leaves free: the tools are SHIFT+ALT and their letter and the CTRL shortcuts get a SHIFT (CTRL+SHIFT+A select all). And if you bind one of them to a key Blender uses, Blender wins. The main shortcuts:
+- _Alongside Blender_ (the new default): Blender's shortcuts (G, S, R, TAB, etc) keep working while a Pixel Art Studio tool is active. In this mode, Pixel Art Studio uses only key combinations that do not conflict with Blender: the tools are SHIFT+ALT and their letter and the CTRL shortcuts get a SHIFT (CTRL+SHIFT+A select all). And if you bind one of them to a key Blender uses, Blender wins. The main shortcuts:
   - D: Tools Popup (also with no tool active)
   - SHIFT+ALT+B: Brush
   - SHIFT+ALT+E: Eraser
@@ -106,7 +104,7 @@ The first time you activate a tool, Pixel Art Studio asks which mode you want. Y
 
 ## Tools Popup without a tool active
 
-With _Alongside Blender_, press D over the 3D Viewport or the Image Editor, even with no Pixel Art Studio tool active, and the Tools Popup opens at the mouse position: the tools, the brush size, the colors and the brushes and patterns. Click a tool and it's active right there.
+With _Alongside Blender_, press D over the 3D Viewport or the Image Editor, even with no Pixel Art Studio tool active, and the Tools Popup opens at the mouse position: tools, brush size, colors and brushes and patterns.
 
 ![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-06-tools-popup.gif)
 
@@ -114,9 +112,7 @@ With _Alongside Blender_, press D over the 3D Viewport or the Image Editor, even
 
 A model made of many objects sharing one texture (like a rig, where every part is its own object) can now be painted everywhere, not only the active object. Every visible part that uses the texture takes the brush where you point, with the brush preview, the grid and the selections on every part. Blender's selection, active object and mode are not changed.
 
-Strokes, shapes and selections stay on the part you started them on, and a part in front of another hides it, as you would expect. With an Armature active, the part under the mouse decides which texture is painted, and the Layers panel follows it.
-
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-07-many-objects.gif)
+Strokes, shapes and selections stay on the part you started them, and a part in front of another hides it, as you would expect. With an Armature active, the part under the mouse decides which texture is painted, and the Layers panel follows it.
 
 ## Texture Dilation
 
@@ -134,7 +130,7 @@ _Export PNG_ (in _Layer Extras_) now asks what to export: _Export Layer_ (or _Ex
 
 ## Keep UVs Together on imported models
 
-Models imported from glTF often have their faces split: the faces only touch each other, their corners are not joined in the mesh. _Keep UVs Together (Join)_ now notices that and asks: weld the corners (and the faces become one group, one UV island) or keep them as they are. The shading is kept the same either way.
+Models imported often have their faces split: the faces only touch each other, their corners are not joined in the mesh. _Keep UVs Together (Join)_ now notices that and asks: weld the corners (and the faces become one group, one UV island) or keep them as is. The shading is kept the same either way.
 
 The _Stacked Faces_ and _Joined Faces_ lists also have a new trash button to remove all groups at once (it asks first), and removing a group now selects the next one in the list.
 
@@ -165,7 +161,7 @@ In v1.3.1, undoing past _Make Canvas_ made the texture transparent, and saving t
   - The eyedropper also samples a plain image in the Image Editor.
 - **New feature:** _Quick Setup_: a new big _Setup_ button for models without a texture (and a click on the model with any tool opens it too). Try pixel sizes (texel densities) live on the model, then _Create Texture_.
   - Every preset, the presets of the preferences and _Custom px/m_. CTRL+Mouse Wheel goes through the presets, CTRL+Z and CTRL+SHIFT+Z go back and forward through the densities tried.
-  - The size of 1 pixel, the pixels in 1 metre and the texture size needed, in the sidebar and over the viewport.
+  - The size of 1 pixel, the pixels in 1 meter and the texture size needed, in the sidebar and over the viewport.
   - 4 grid previews: PICO-8, Checker, Color and UV.
   - _Isolate Selected_ (NUMPAD /), using Blender's Local View.
   - Clicking another object while open makes it the model being tried, at the same density.
