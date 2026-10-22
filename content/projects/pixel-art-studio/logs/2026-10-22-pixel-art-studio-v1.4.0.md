@@ -3,7 +3,6 @@ layout: "layouts/project-log.njk"
 title: "Pixel Art Studio v1.4.0: Quick Setup, paint existing models right away, shortcuts alongside Blender and more!"
 date: "2026-10-22T09:00:00.000Z"
 type: "project-log"
-draft: true
 parentProject: "pixel-art-studio"
 logCategories: ["Update", "New Release"]
 projectStyles: ["Gamedev", "Hand-Painted Texture", "PS1", "Pixel Art", "N64"]
@@ -31,15 +30,18 @@ Check the list of new features and improvements (full changelog at the bottom).
 
 ## Open your model and paint
 
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-3-03-zero-setup-existing-models.gif)
+
 _Make Canvas_ is gone. If your model already has UVs and a texture, just click a tool and paint. The first stroke turns the texture into a Pixel Art Studio canvas (with layers), using your UVs and your textures.
 
 It's not only the brush: any tool, _Add Layer_, _Select All_, a paste, _Import PNG_, etc, they all automatically make the canvas on the first use, so no setup steps required from you.
 
 Things that only read the texture (eyedropper, hovering, unwrapping, exporting, saving) never make a canvas, so your texture stays untouched until you actually paint it.
 
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-3-03-zero-setup-existing-models.gif)
 
 ## Quick Setup: preview and experiment pixel sizes (texel densities)
+
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-1-01-quick-setup.gif)
 
 For a model without a texture, there's a new big _Setup_ button at the top of the panel. It opens _Quick Setup_:
 - A focused 3D viewport with model framed, with the pixel grid texture drawn live on the model, at the density you are trying.
@@ -52,9 +54,10 @@ For a model without a texture, there's a new big _Setup_ button at the top of th
 
 And you can click another object while Quick Setup is open to try with the other object, at the same density, so you can compare the parts of a model.
 
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-1-01-quick-setup.gif)
 
 ## Try Pixel Densities
+
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-2-02-experiment-densities.gif)
 
 For a model that has a texture, _Try Pixel Densities_ (in the _Pixel Density_ panel) opens the same mode:
 - _Current Density_ goes back to the density the model has now.
@@ -63,8 +66,6 @@ For a model that has a texture, _Try Pixel Densities_ (in the _Pixel Density_ pa
 - CTRL+Z to undo works.
 
 When the model's pixel size is different from the scene's density, the _Try Pixel Densities_ button turns orange, so you know there's something to look at.
-
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-2-02-experiment-densities.gif)
 
 It works on models made of many objects too, like a rig: click another part while it's open and that part is tried, at the same density.
 
@@ -81,6 +82,8 @@ With the _Quick Unwrap_ box ticked, _Create Texture_ and _Apply New Density_ giv
 There's also a new eye button beside _Quick Unwrap Model_ (in the _UV_ panel), which opens this preview directly: try UV unwrapping and pixel sizes without changing your model and texture.
 
 ## Shortcuts alongside Blender
+
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-6-06-shortcut-presets.gif)
 
 Pixel Art Studio's shortcuts now have 2 modes:
 - _Alongside Blender_ (the new default): Blender's shortcuts (G, S, R, TAB, etc) keep working while a Pixel Art Studio tool is active. In this mode, Pixel Art Studio uses only key combinations that do not conflict with Blender: the tools are SHIFT+ALT and their letter and the CTRL shortcuts get a SHIFT (CTRL+SHIFT+A select all). And if you bind one of them to a key Blender uses, Blender wins. The main shortcuts:
@@ -100,8 +103,6 @@ The first time you activate a tool, Pixel Art Studio asks which mode you want. Y
 
 [All the shortcuts of both modes](https://pardalltools.github.io/pixel-art-studio-docs/shortcuts.html).
 
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-6-06-shortcut-presets.gif)
-
 ## Tools Popup without a tool active
 
 With _Alongside Blender_, press D over the 3D Viewport or the Image Editor, even with no Pixel Art Studio tool active, and the Tools Popup opens at the mouse position: tools, brush size, colors and brushes and patterns.
@@ -114,13 +115,13 @@ Strokes, shapes and selections stay on the part you started them, and a part in 
 
 ## Texture Dilation
 
+![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-5-05-dilation.gif)
+
 New _Texture Dilation_ in the _Layer Extras_ panel (inspired by Photopea's Texture Dilation, made for pixel art): every transparent texel close to the painting takes the color of the nearest painted texel, with hard edges, so no seam shows at the edges of the UV islands (when the texture is filtered, mipmapped or seen from far away).
 - Apply it to the selected layer, the selected group or the whole texture. For a group or the whole texture, the fill goes into a new layer (_Texture Dilated_), so everything stays editable and you can hide it to turn it off.
 - _Radius_: how far the colors reach.
 - _Crop_: throws away the painted texels on the edges first, and fills them again from further in (good for edges that came out blurry or dark).
 - A live preview while the dialog is open, and only the selected texels are filled when there's a selection.
-
-![](/media/projects/pixel-art-studio/changelogs/v1.4.0/pixelartstudio-v1.4.0-5-05-dilation.gif)
 
 ## Export the whole texture as PNG
 
@@ -206,7 +207,7 @@ In v1.3.1, undoing past _Make Canvas_ made the texture transparent, and saving t
 - **Bug fix:** Export PNG or Import PNG over a maximized editor, with Blender's File Browser set to _Maximized Area_, stopped the active tool with an error.
 - **Bug fix:** The front parts of a model made of many objects painted the parts behind them.
 - **Bug fix:** _Select Zone Faces_ also selected faces outside the zone.
-- **Bug fix:** _Keep UVs Together (Join)_ on a glTF import made a group for every two triangles.
+- **Bug fix:** _Keep UVs Together (Join)_ on a glTF, obj or DAE import made a group for every two triangles.
 - **Bug fix:** The Export PNG file name of a texture named like `Kombi.001` proposed another texture's file name.
 
 {% projectLinks %}
