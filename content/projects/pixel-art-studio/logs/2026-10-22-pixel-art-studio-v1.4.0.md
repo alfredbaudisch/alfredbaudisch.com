@@ -65,7 +65,7 @@ For a model that has a texture, _Try Pixel Densities_ (in the _Pixel Density_ pa
 - _Apply New Density_ applies it. If the texture is painted, it asks first: _Keep my painting_ (every layer is scaled to the new pixel size, the painting stays where it is on the model) or _Start with a blank texture_. When the new density scales the painting unevenly, it suggests the nearest densities that scale exactly.
 - CTRL+Z to undo works.
 
-When the model's pixel size is different from the scene's density, the _Try Pixel Densities_ button turns orange, so you know there's something to look at.
+When the model's pixel size is different from the scene's density, the _Try Pixel Densities_ button turns red, so you know there's something to look at.
 
 It works on models made of many objects too, like a rig: click another part while it's open and that part is tried, at the same density.
 
@@ -163,7 +163,7 @@ In v1.3.1, undoing past _Make Canvas_ made the texture transparent, and saving t
   - _Isolate Selected_ (NUMPAD /), using Blender's Local View.
   - Clicking another object while open makes it the model being tried, at the same density.
   - _Create Texture_ makes the texture at the size needed, the material, the UVs, the scene's density and _Setup Viewport_, in one undo step.
-- **New feature:** _Try Pixel Densities_ for models with a texture, in the _Pixel Density_ panel (orange when the model's pixel size is different from the scene's density).
+- **New feature:** _Try Pixel Densities_ for models with a texture, in the _Pixel Density_ panel (red when the model's pixel size is different from the scene's density).
   - _Current Density_ and _Current Texture_ (the model's own texture previewed at the new pixel size).
   - _Apply New Density_ asks for a painted texture: _Keep my painting_ (scaled to the new pixel size) or _Start with a blank texture_, with suggestions of densities that scale exactly, and _Shrink texture to fit_ when going down.
   - When something can't be applied, it says why in a popup, before anything changes.
