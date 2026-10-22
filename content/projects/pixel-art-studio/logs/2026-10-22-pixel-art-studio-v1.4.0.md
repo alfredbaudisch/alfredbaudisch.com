@@ -85,17 +85,20 @@ There's also a new eye button beside _Quick Unwrap Model_ (in the _UV_ panel), w
 ## Shortcuts alongside Blender
 
 Pixel Art Studio's shortcuts now have 2 modes:
-- _Alongside Blender_ (the new default): Blender's shortcuts (G, S, R, TAB, etc) keep working while a Pixel Art Studio tool is active. Pixel Art Studio uses only key combinations Blender leaves free: the tools are SHIFT+ALT and their letter (SHIFT+ALT+B brush, SHIFT+ALT+E eraser) and the CTRL shortcuts get a SHIFT (CTRL+SHIFT+A select all). And if you bind one of them to a key Blender uses, Blender wins.
-- _Pixel Art Studio Only_: the classic mode, exactly like before. While a tool is active, the keys are Pixel Art Studio's, like in Aseprite (B brush, E eraser, G bucket).
+- _Alongside Blender_ (the new default): Blender's shortcuts (G, S, R, TAB, etc) keep working while a Pixel Art Studio tool is active. Pixel Art Studio uses only key combinations Blender leaves free: the tools are SHIFT+ALT and their letter and the CTRL shortcuts get a SHIFT (CTRL+SHIFT+A select all). And if you bind one of them to a key Blender uses, Blender wins. The main shortcuts:
+  - D: Tools Popup (also with no tool active)
+  - SHIFT+ALT+B: Brush
+  - SHIFT+ALT+E: Eraser
+  - ALT+X: swap the primary and secondary colors
+  - Hold ALT and click: Eyedropper
+- _Pixel Art Studio Only_: the classic mode, exactly like before. While a tool is active, the keys are Pixel Art Studio's, like in Aseprite. The main shortcuts:
+  - F: Tools Popup
+  - B: Brush
+  - E: Eraser
+  - X: swap the primary and secondary colors
+  - Hold ALT and click: Eyedropper
 
 The first time you activate a tool, Pixel Art Studio asks which mode you want. You can change it any time in the add-on preferences (_Shortcuts_ tab), which also shows when a shortcut of yours clashes with a Blender one. If you had customized your shortcuts, don't worry: they are all kept, and the question already suggests _Pixel Art Studio Only_.
-
-The main shortcuts (_Alongside Blender_ / _Pixel Art Studio Only_):
-- Tools Popup: D / F
-- Brush: SHIFT+ALT+B / B
-- Eraser: SHIFT+ALT+E / E
-- Swap primary and secondary colors: ALT+X / X
-- Eyedropper: hold ALT and click (both modes)
 
 [All the shortcuts of both modes](https://pardalltools.github.io/pixel-art-studio-docs/shortcuts.html).
 
