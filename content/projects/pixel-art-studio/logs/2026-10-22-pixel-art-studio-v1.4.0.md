@@ -9,12 +9,12 @@ logCategories: ["Update", "New Release"]
 projectStyles: ["Gamedev", "Hand-Painted Texture", "PS1", "Pixel Art", "N64"]
 tools: ["Blender", "Aseprite"]
 tags: ["N64", "PS1", "Blender", "Aseprite", "Plugin", "Tools", "Pixel Art", "Gamedev", "Texturing", "Texture", "Texture Painting"]
-featuredImage: "/media/projects/pixel-art-studio/changelogs/v1.2.0/pixel-art-studio-1.2.0-cover.png"
-featuredImageThumb: "/media/projects/pixel-art-studio/changelogs/v1.2.0/pixel-art-studio-1.2.0-cover-thumb.jpg"
+featuredImage: "/media/projects/pixel-art-studio/changelogs/v1.4.0/pixel-art-studio-1.4.0-cover.png"
+featuredImageThumb: "/media/projects/pixel-art-studio/changelogs/v1.4.0/pixel-art-studio-1.4.0-cover-thumb.jpg"
 metaDescription: "Pixel Art Studio for Blender v1.4.0: paint on existing models without setup, Quick Setup to try texel densities (pixel sizes) live on the model, shortcuts alongside Blender's, Texture Dilation and much more."
 ---
 
-Open an existing or old models and paint right away without doing any kind of setup, Quick Setup to preview pixel sizes, UVs and textures, Try Pixel Densities without losing your painting, UV previews, shortcuts that live alongside Blender's actions, Tools Popup anywhere, painting models made of many objects, Texture Dilation, and much more!
+Open existing or old models and paint right away without doing any kind of setup, for new models, there's a new Quick Setup mode to preview pixel sizes, UVs and textures, Try Pixel Densities without losing your painting, UV previews, shortcuts that live alongside Blender's actions, Tools Popup anywhere, painting models made of many objects, Texture Dilation, and much more!
 
 Pixel Art Studio is used by more than 2000 people now, and the most common frustration was the setup, specially pixel sizes (texel densities): which density to choose, which button to click first, what happens with the texture when you change your mind, etc? So v1.4.0 is called "FRUSTRATION FREE" and it is all about getting started:
 - **A model that already has UVs and a texture**: no setup at all. Click a tool and paint.
