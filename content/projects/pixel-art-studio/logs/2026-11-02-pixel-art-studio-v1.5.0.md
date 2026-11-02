@@ -62,6 +62,7 @@ Docs: [Texture Filtering and Seam Padding](https://pardalltools.github.io/pixel-
 - **Improvement:** The swatch of the current color has a black or white ring around it, easier to see than the old pressed look.
 - **Improvement:** _Apply Texel Density_ lays out a new object alone on a painted texture shared by other objects, and the "does not fit" warning says what to do.
 - **Improvement:** A layer moved with the _Move_ tool (or an image bigger than the canvas) takes every tool where it shows: brush, symmetry, patterns, gradient, bucket, Blur, Shading, masks.
+- **Bug fix:** _Create Texture_ (Quick Setup and the canvas wizard) on a new model split into several materials without textures (ex: _M_Face_ and _M_Hair_) added a material on no face, so the model stayed blank. Now every face paints the texture and each material keeps its name.
 - **Bug fix:** With symmetry on, strokes on a model that isn't symmetric (ex: Blender's icosphere) painted random dabs anywhere on the model.
 - **Bug fix:** _Merge Down_ moved a layer back to where it was before the _Move_ tool slid it.
 - **Bug fix:** Undoing a merge into the pixel grid layer left the merged art in the grid.
