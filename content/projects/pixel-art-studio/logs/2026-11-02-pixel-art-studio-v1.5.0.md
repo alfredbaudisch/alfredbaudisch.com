@@ -1,6 +1,6 @@
 ---
 layout: "layouts/project-log.njk"
-title: "Pixel Art Studio v1.5.0: Linear and N64 texture filtering with seamless UVs, square and circle selections and more"
+title: "Pixel Art Studio v1.5.0: Linear and N64 texture filtering with seamless UVs"
 date: "2026-11-02T09:00:00.000Z"
 type: "project-log"
 parentProject: "pixel-art-studio"
@@ -10,10 +10,10 @@ tools: ["Blender", "Aseprite"]
 tags: ["N64", "PS1", "Blender", "Aseprite", "Plugin", "Tools", "Pixel Art", "Gamedev", "Texturing", "Texture", "Texture Painting"]
 featuredImage: "/media/projects/pixel-art-studio/changelogs/v1.5.0/pixel-art-studio-1.5.0-cover.png"
 featuredImageThumb: "/media/projects/pixel-art-studio/changelogs/v1.5.0/pixel-art-studio-1.5.0-cover-thumb.jpg"
-metaDescription: "Pixel Art Studio for Blender v1.5.0: Texture Filtering (Closest, Linear, N64 3 Point) with Seam Padding so UV seams don't show, square and circle selections with Shift, and fixes. The last version supporting Blender 3 and 4."
+metaDescription: "Pixel Art Studio for Blender v1.5.0: Texture Filtering (Closest, Linear, N64 3 Point) with Seam Padding, it doesn't show seams on smooth texture painting. Lots of fixes. The last version supporting Blender 3 and 4."
 ---
 
-Texture Filtering (_Closest_, _Linear_ and _N64 (3 Point)_) with Seam Padding, so UV seams don't show on a filtered texture, in Blender and in the game engines. Plus square and circle selections, and fixes.
+Texture Filtering (_Closest_, _Linear_ and _N64 (3 Point)_) with Seam Padding, so UV seams don't show on interpolated (filtered, smooth) textures in Blender and in game engines, that means you can now use Pixel Art Studio 1-click UV unwrap to do non-pixel art texture painting. Plus square and circle selections, and fixes.
 
 **v1.5 is the last version supporting Blender 3 and 4.** Updates after it are made and tested for Blender 5 and newer only. On Blender 3.6 to 4.x, keep v1.5.
 
@@ -23,7 +23,9 @@ Texture Filtering (_Closest_, _Linear_ and _N64 (3 Point)_) with Seam Padding, s
 
 ## Texture Filtering: Closest, Linear and N64 (3 Point)
 
-- New _Filtering_ row in the _Setup_ panel, under _Paint On_: _Closest_ (default, sharp pixels), _Linear_ or _N64 (3 Point)_ (the N64's own filter).
+You can now use Pixel Art Studio's 1-click UV Unwrapping and UV tools to also do smooth texture painting (NOTICE: Pixel Art Studio still does not have smooth brushes, but our UV tools and seam padding now allow you to do 1-click UV unwrapping with Pixel Art Studio and then use Blender's Texture Painting or other software for texture painting. Pixel Art Studio's own smooth brushes and airbrushes are coming in v2.0, this is the 1st step towards it).
+
+- New _Filtering_ row in the _Setup_ panel, under _Paint On_: _Closest_ (default, sharp pixels), _Linear_ or _N64 (3 Point)_ (N64's filter).
 - Every material using the texture follows, one undo step.
 - _Linear_ and _N64 (3 Point)_ raise _Margin (px)_ in the _Unwrap Options_ to 4 (never lowered), and every unwrap keeps the islands at least 2 texels apart on a filtered texture.
 - A painted texture whose islands are too close asks _Lay Out Again_ (new UVs, the painting kept) or _Not Now_.
