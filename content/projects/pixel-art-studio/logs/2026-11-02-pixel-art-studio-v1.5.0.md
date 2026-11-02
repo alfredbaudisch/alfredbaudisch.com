@@ -8,8 +8,8 @@ logCategories: ["Update", "New Release"]
 projectStyles: ["Gamedev", "Hand-Painted Texture", "PS1", "Pixel Art", "N64"]
 tools: ["Blender", "Aseprite"]
 tags: ["N64", "PS1", "Blender", "Aseprite", "Plugin", "Tools", "Pixel Art", "Gamedev", "Texturing", "Texture", "Texture Painting"]
-featuredImage: "/media/projects/pixel-art-studio/changelogs/v1.5.0/pixel-art-studio-1.5.0-cover.png"
-featuredImageThumb: "/media/projects/pixel-art-studio/changelogs/v1.5.0/pixel-art-studio-1.5.0-cover-thumb.jpg"
+featuredImage: "/media/projects/pixel-art-studio/changelogs/v1.5.0/pixel-art-studio-cover-v1.5.png"
+featuredImageThumb: "/media/projects/pixel-art-studio/changelogs/v1.5.0/pixel-art-studio-cover-v1.5-thumb.jpg"
 metaDescription: "Pixel Art Studio for Blender v1.5.0: Texture Filtering (Closest, Linear, N64 3 Point) with Seam Padding, it doesn't show seams on smooth texture painting. Lots of fixes. The last version supporting Blender 3 and 4."
 ---
 
