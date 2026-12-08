@@ -2,7 +2,7 @@
 layout: "layouts/page.njk"
 title: "About"
 date: "2021-03-12"
-updated: "2025-06-26"
+updated: "2026-12-08"
 metaDescription: "Self-taught software engineer, master of learning techniques and database architecture. Elixir &amp; Phoenix authority. Indie game developer."
 type: "page"
 aboutIntroImage: "/media/wp-content/2021/03/200205-Alfred-Koda-1-350x350.jpg"
@@ -33,19 +33,11 @@ In order to get better at art and other creative skills and to live a small port
 
 ## Current Work
 
--   **Senior Software Engineer at [FarmBackup](https://farmbackup.com)**
+Currently no employed by third-parties, working full-time on own projects and my own art via my solo studio [Pardall Games](https://pardallgames.com):
 
--   Location: Curitiba, Brazil
-
--   Engineer of real-time farming, tracking and mapping systems and APIs, responsible for all layers, except frontend \* (from the specification to the development of the backend, database modeling, database administration, to testing, documenting, deploying, and monitoring).
-
--   Agrotech data scientist and data analyst.
-
--   **Languages and platforms:** Elixir, Phoenix Web Framework, Ecto, JavaScript, Redux, React, React Native, PostgreSQL, Heroku, AWS, Bash
-
--   Heavy usage of Phoenix Channels.
-
-_\* When it comes to the frontend in React and React Native I just take care of the data modeling and making sure everything is handling backend events correctly._ _When it comes to frontend in general, I'm not good with CSS._
+- Games: [Brazilian Street Food Simulator](https://brazil.pardallgames.com/), an open world simulator, cooking and farming game in the streets of Brazil.
+- Gamedev tools: [Pixel Art Studio for Blender](https://pixelartstudio.pardallgames.com), [Vertex Studio for Godot](/projects/software/vertex-studio/).
+- Game preservation: [Pardall Games Library](https://library.pardallgames.com) (a Play Station 1, Nintendo 64 and Sega Saturn asset library and digital museum).
 
 ## Main Professional Skills
 
