@@ -33,7 +33,7 @@ In order to get better at art and other creative skills and to live a small port
 
 ## Current Work
 
-Currently no employed by third-parties, working full-time on own projects and my own art via my solo studio [Pardall Games](https://pardallgames.com):
+Working full-time on own projects and my own art via my solo studio [Pardall Games](https://pardallgames.com):
 
 - Games: [Brazilian Street Food Simulator](https://brazil.pardallgames.com/), an open world simulator, cooking and farming game in the streets of Brazil.
 - Gamedev tools: [Pixel Art Studio for Blender](https://pixelartstudio.pardallgames.com), [Vertex Studio for Godot](/projects/software/vertex-studio/).
