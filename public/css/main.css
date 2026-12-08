@@ -1165,6 +1165,68 @@ pre code {
   fill: currentColor;
 }
 
+/* monochrome image icons (follow currentColor via mask) */
+.social-icon-mask {
+  display: block;
+  width: 20px;
+  height: 20px;
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+
+.social-icon-pardall {
+  --icon: url("/images/icons/pardall-games.png");
+}
+
+/* tooltip: a label slip that pops in under the icon on hover/focus */
+.social-link a {
+  position: relative;
+}
+
+.social-link a[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 8px);
+  translate: -50% 0;
+  rotate: -3deg;
+  z-index: 20;
+  white-space: nowrap;
+  line-height: 1.2;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--color-bg);
+  background: var(--color-text-bright);
+  border: 2px solid var(--color-bg);
+  box-shadow: 3px 3px 0 var(--color-bg);
+  padding: 3px 10px;
+  pointer-events: none;
+  opacity: 0;
+  scale: 0.4;
+  visibility: hidden;
+}
+
+.social-link a[data-tip]:hover::after,
+.social-link a[data-tip]:focus-visible::after {
+  visibility: visible;
+  animation: social-tip-pop 0.35s cubic-bezier(0.3, 1.8, 0.5, 1) forwards;
+}
+
+@keyframes social-tip-pop {
+  from { opacity: 0; scale: 0.4; }
+  to { opacity: 1; scale: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-link a[data-tip]:hover::after,
+  .social-link a[data-tip]:focus-visible::after {
+    animation: none;
+    opacity: 1;
+    scale: 1;
+  }
+}
+
 .social-link .screen-reader-text {
   position: absolute;
   width: 1px;
@@ -1844,6 +1906,7 @@ pre[class*="language-"] {
 .links-section,
 .table-of-contents {
   margin-top: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
   padding: var(--spacing-md);
   border-top: var(--border-style-light);
   border-left: var(--border-style-light);
