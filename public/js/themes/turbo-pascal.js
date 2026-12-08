@@ -157,36 +157,24 @@
 
   function statusBar() {
     if (document.querySelector(".tp-statusbar")) return;
-    var bar = el("nav", "tp-statusbar");
-    bar.setAttribute("aria-label", "Shortcuts");
-
-    var keys = [
-      ["F1", "Help", "/about/", ""],
-      ["F2", "Contact", "/contact/", "tp-key-extra"],
-      ["F3", "Open", "/archive/", ""],
-      ["F5", "Projects", "/projects/", "tp-key-extra"],
-      ["F10", "Menu", "#", ""]
-    ];
-    keys.forEach(function (k) {
-      var a = el("a", k[3] || null);
-      a.href = k[2];
-      a.append(el("kbd", null, k[0]), " " + k[1]);
-      if (k[0] === "F10") {
-        a.addEventListener("click", function (e) {
-          e.preventDefault();
-          window.scrollTo({ top: 0, behavior: "smooth" });
-          var first = document.querySelector(".site-logo");
-          if (first) first.focus({ preventScroll: true });
-        });
-      }
-      bar.appendChild(a);
-    });
+    var bar = el("div", "tp-statusbar");
 
     var hint = el("span", "tp-hint");
     hint.setAttribute("aria-hidden", "true");
     var defaultHint = (document.title || "").split(" - ")[0];
     hint.textContent = defaultHint;
     bar.appendChild(hint);
+
+    var top = el("a", "tp-top");
+    top.href = "#";
+    top.append(el("span", "tp-hk", "T"), "op");
+    top.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      var first = document.querySelector(".site-logo");
+      if (first) first.focus({ preventScroll: true });
+    });
+    bar.appendChild(top);
     document.body.appendChild(bar);
 
     function show(target) {
