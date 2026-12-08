@@ -12,7 +12,7 @@ aboutIntroImageCaption: "Koda the Dachshund and I"
 aboutIntroText: |
   <p><strong>Alfred Reinold Baudisch, self-taught software engineer</strong>, jack of all trades, master of learning techniques and database architecture, <strong>with 30 years of software development experience</strong> (started in 1993).</p>
   
-  <p>I have worked on hundreds of software development projects, using many different languages and frameworks. <strong>Elixir and Phoenix authority since 2015.</strong> Currently working as Elixir backend developer and PostgreSQL data architect in Copenhagen, Denmark.</p>
+  <p>I have worked on hundreds of software development projects, using many different languages and frameworks. <strong>Elixir and Phoenix authority since 2015.</strong> Currently working in my own projects: indie games, game development tools and PS1 and N64 game preservation and archivism.</p>
 ---
 
 > My life's mission is to acquire knowledge in _every possible field and subject_. The world has so much to offer, that the idea of _focusing on a single subject_ my whole life would be the same as _throwing away my opportunity to live_.
@@ -35,7 +35,7 @@ In order to get better at art and other creative skills and to live a small port
 
 -   **Senior Software Engineer at [FarmBackup](https://farmbackup.com)**
 
--   Location: Copenhagen, Denmark
+-   Location: Curitiba, Brazil
 
 -   Engineer of real-time farming, tracking and mapping systems and APIs, responsible for all layers, except frontend \* (from the specification to the development of the backend, database modeling, database administration, to testing, documenting, deploying, and monitoring).
 
