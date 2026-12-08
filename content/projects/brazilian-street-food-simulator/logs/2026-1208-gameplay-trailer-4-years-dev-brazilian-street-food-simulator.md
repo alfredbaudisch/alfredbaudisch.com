@@ -1,6 +1,6 @@
 ---
 layout: "layouts/project-log.njk"
-title: "Gameplay trailer after 4 years of solo development"
+title: "Brazilian Street Food Simulator - Gameplay trailer after 4 years of solo development"
 date: "2026-12-08T10:10:23.000Z"
 type: "project-log"
 parentProject: "brazilian-street-food-simulator"

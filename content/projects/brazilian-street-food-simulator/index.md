@@ -34,6 +34,7 @@ Start broke in a back alley and become a street food tycoon: squeeze sugarcane j
 
 {% projectLinks %}
 
+
 Brazilian Street Food Simulator is an open world street food simulator where you are free to do whatever you want in 1998 Brazil, the Brazilian way (the "jeitinho brasileiro"), with places, flora and fauna typical from Brazil.
 
 Start broke, with nothing, build makeshift contraptions ("gambiarras") and sell sugarcane juice, meat skewers, tapioca and popcorn. Sell on an empty lot, on the street, at street fairs, in front of the school or the airport, at Brazilian festivals and festivities, and even by the roadside, to truckers.
