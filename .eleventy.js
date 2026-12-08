@@ -58,6 +58,7 @@ module.exports = function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("public/js/post-images.js");
     eleventyConfig.addPassthroughCopy("public/js/code-blocks.js");
     eleventyConfig.addPassthroughCopy("public/js/mobile-menu.js");
+    eleventyConfig.addPassthroughCopy({ "public/js/themes": "js/themes" });
   } else {
     // In development, copy all JS files
     eleventyConfig.addPassthroughCopy({
@@ -764,8 +765,9 @@ module.exports = function(eleventyConfig) {
       // Exclude drafts - check if page.data exists first
       if (page.data && page.data.draft) return false;
 
-      // Exclude redirect pages
+      // Exclude redirect pages (build results carry no page data, so match the redirect template itself)
       if (page.data && page.data.sitemap === false) return false;
+      if (page.inputPath && page.inputPath.replace(/\\/g, '/').endsWith('/redirect.njk')) return false;
       
       return true;
     });

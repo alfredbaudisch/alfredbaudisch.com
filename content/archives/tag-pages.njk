@@ -37,7 +37,7 @@ eleventyComputed:
           {% if item.data.updated %}
           <span class="updated">Updated: <time datetime="{{ item.data.updated | dateISO }}">{{ item.data.updated | dateDisplay("MMMM d, yyyy") }}</time></span>
           {% endif %}
-          <span class="content-type">({{ item | getPostTypeLabel }})</span>
+          {% set typeLabel = item | getPostTypeLabel %}{% if typeLabel %}<span class="content-type">({{ typeLabel }})</span>{% endif %}
         </div>
         
         {% if item.data.excerpt or item.templateContent %}

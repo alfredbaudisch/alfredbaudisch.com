@@ -357,6 +357,63 @@ body {
   text-decoration: underline;
 }
 
+/* Theme menu (header.njk, theme-switcher.js): a nav dropdown like Projects, opened on the right edge */
+.nav-theme-icon {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  vertical-align: middle;
+  position: relative;
+  top: -0.1em;
+}
+
+.nav-theme-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .nav-theme-label {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    margin-left: 0.5em;
+  }
+}
+
+@media (min-width: 769px) {
+  html:not([data-theme="turbo-pascal"]) .site-header .nav-list .nav-theme-toggle {
+    padding-left: 0.45em;
+    padding-right: 0.45em;
+  }
+}
+
+.site-header .nav-list > .nav-theme-menu > .nav-dropdown {
+  left: auto;
+  right: 0;
+  min-width: max-content;
+}
+
+.site-header .nav-theme-menu .nav-dropdown a {
+  white-space: nowrap;
+}
+
+.nav-theme-menu:focus-within > .nav-dropdown,
+.nav-theme-menu.is-open > .nav-dropdown {
+  display: block;
+}
+
+.nav-theme-menu .nav-dropdown a[aria-current="true"]::after {
+  content: " ◄";
+}
+
+
 /* Typography */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-main);

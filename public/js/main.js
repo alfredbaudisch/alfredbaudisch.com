@@ -33,4 +33,5 @@ require('./gallery.js');
 require('./post-images.js');
 require('./code-blocks.js');
 require('./mobile-menu.js');
+require('./theme-switcher.js');
 

@@ -22,7 +22,7 @@ permalink: /archive/
         <h3 class="post-item-title">
           <a href="{{ item.url }}">{{ item.data.title }}</a>
         </h3>
-        <span class="post-item-type">({{ item | getPostTypeLabel }})</span>
+        {% set typeLabel = item | getPostTypeLabel %}{% if typeLabel %}<span class="post-item-type">({{ typeLabel }})</span>{% endif %}
         
         <div class="post-item-meta">
           {% if item.data.updated %}

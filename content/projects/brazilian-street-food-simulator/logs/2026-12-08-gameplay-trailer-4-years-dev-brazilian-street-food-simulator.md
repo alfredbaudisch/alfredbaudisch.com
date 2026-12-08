@@ -9,6 +9,8 @@ tags: ["animation", "game", "gamedev", "steam", "blender", "godot", "brazil"]
 tools: ["Blender", "Godot"]
 featuredImage: "/media/projects/brazilian-street-food-simulator/brfoosim-thumb-feira-de-rua.png"
 featuredImageThumb: "/media/projects/brazilian-street-food-simulator/brfoosim-thumb-feira-de-rua-thumb.jpg"
+redirectFrom:
+  - "/project-logs/2026-1208-gameplay-trailer-4-years-dev-brazilian-street-food-simulator/"
 ---
 
 Gameplay and graphics reveal after 4 years in silent development! Brazilian Street Food Simulator is now an open world game. Start broke in a back alley and become a street food tycoon: squeeze sugarcane juice, fry pastel, grill skewers on the streets, roadside, street markets and Brazilian festivals. Grow with a camper van, your own cane field farm. Manage your store and staff. Adopt dogs. A cozy open world simulator game.

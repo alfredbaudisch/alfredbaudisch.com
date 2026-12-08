@@ -35,7 +35,8 @@ function buildJS() {
       '--format=iife',
       '--platform=browser',
       '--target=es2015',
-      `--outfile=${outfile}`
+      `--outfile=${outfile}`,
+      '--legal-comments=none'
     ];
 
     if (isProduction) {

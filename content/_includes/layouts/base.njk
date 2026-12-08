@@ -102,6 +102,21 @@
   
   <!-- Stylesheets -->
   <link rel="stylesheet" href="{{ assets.css }}">
+  <!-- Theme: the visitor's choice (footer selector, saved in localStorage "theme"), else the default.
+       "classic" is main.css alone; any other theme adds its override stylesheet and decoration script. -->
+  <script>
+    (function () {
+      var themes = {{ themes.list | dump | safe }}, t = null;
+      try { t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("theme"); } catch (e) {}
+      if (!themes.some(function (x) { return x.id === t; })) t = "{{ themes.default }}";
+      document.documentElement.setAttribute("data-theme", t);
+      if (t !== "classic") {
+        document.write('<link rel="stylesheet" id="theme-css" href="/css/themes/' + t + '.css">');
+        document.write('<script src="/js/themes/' + t + '.js" defer><\/script>');
+      }
+    })();
+  </script>
+  <noscript><link rel="stylesheet" href="/css/themes/{{ themes.default }}.css"></noscript>
   <!-- JetBrains Mono font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -129,6 +144,7 @@
   <script src="/js/post-images.js"></script>
   <script src="/js/code-blocks.js"></script>
   <script src="/js/mobile-menu.js"></script>
+  <script src="/js/theme-switcher.js"></script>
   {%- endif -%}
 </body>
 </html>

@@ -1,0 +1,21 @@
+{
+  "default": "turbo-pascal",
+  "list": [
+    {
+      "id": "turbo-pascal",
+      "name": "Turbo Pascal"
+    },
+    {
+      "id": "pardall-90s",
+      "name": "Pardall 90s"
+    },
+    {
+      "id": "pardall-studio",
+      "name": "Pardall Studio"
+    },
+    {
+      "id": "classic",
+      "name": "Classic VGA"
+    }
+  ]
+}

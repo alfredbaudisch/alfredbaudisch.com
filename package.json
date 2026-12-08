@@ -5,7 +5,8 @@
   "main": ".eleventy.js",
   "scripts": {
     "clean": "rimraf _site",
-    "build": "npm run clean && cross-env NODE_ENV=production npm run build:js && cross-env NODE_ENV=production npm run build:css && cross-env NODE_ENV=production eleventy",
+    "build": "npm run clean && cross-env NODE_ENV=production npm run build:js && cross-env NODE_ENV=production npm run build:css && cross-env NODE_ENV=production eleventy && npm run strip-comments",
+    "strip-comments": "node scripts/strip-comments.js",
     "build:js": "node scripts/build-js.js --production",
     "build:js:dev": "node scripts/build-js.js",
     "build:css": "node scripts/build-css.js --production",
