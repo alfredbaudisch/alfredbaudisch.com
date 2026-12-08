@@ -62,7 +62,7 @@ Currently no employed by third-parties, working full-time on own projects and my
 
 ## Personal Details
 
--   Brazilian, currently in Copenhagen – Denmark
+-   Brazilian, currently in Curitiba – PR – Brazil.
 
 -   Self-taught programming when I was a kid, developed my first software at the age of 8 and first freelance work at the age of 13.
 
