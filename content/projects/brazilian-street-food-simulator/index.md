@@ -2,23 +2,24 @@
 layout: "layouts/project.njk"
 title: "Brazilian Street Food Simulator"
 date: "2022-08-22T10:41:33.000Z"
-updated: "2022-09-05T13:36:02.000Z"
+updated: "2026-12-08T10:00:02.000Z"
 type: "project"
-tags: ["animation", "game", "gamedev", "steam", "ue4", "unreal engine"]
+tags: ["animation", "game", "gamedev", "steam", "blender", "godot", "brazil"]
 projectStyles: ["Gamedev"]
 projectStatus: ["Work In Progress"]
 projectTypes: ["Games"]
-tools: ["Blender", "C++", "Substance Painter", "Unreal Engine"]
-featuredImage: "/media/wp-content/2022/08/BrazilianStreetFoodSimulator-Thumb.jpg"
-featuredImageThumb: "/media/wp-content/2022/08/BrazilianStreetFoodSimulator-Thumb-768x432.jpg"
-featuredImageSmall: "/media/wp-content/2022/08/BrazilianStreetFoodSimulator-Thumb-300x169.jpg"
+tools: ["Blender", "Godot", "GDScript"]
+featuredImage: "/media/projects/brazilian-street-food-simulator/brfoosim-thumb-feira-de-rua.png"
+featuredImageThumb: "/media/projects/brazilian-street-food-simulator/brfoosim-thumb-feira-de-rua-thumb.jpg"
 links:
   - name: "Steam"
     url: "https://store.steampowered.com/app/2125110?utm_source=alfredbaudisch&utm_campaign=project_page"
+  - name: "Website"
+    url: "https://brazil.pardallgames.com/"
+  - name: "Press kit"
+    url: "https://brazil.pardallgames.com/presskit/"
   - name: "Itch.io"
     url: "https://alfredbaudisch.itch.io/brazilian-street-food-simulator"
-  - name: "Newsletter"
-    url: "https://pardallgames.com"
   - name: "Twitter"
     url: "https://twitter.com/pardallgames"
   - name: "Instagram"
@@ -27,11 +28,45 @@ links:
     url: "https://twitter.com/PardallGames/status/1560658418431434753"
 ---
 
+Start broke in a back alley and become a street food tycoon: squeeze sugarcane juice, fry pastel, grill skewers on the streets, roadside, street markets and Brazilian festivals. Grow with a camper van, your own cane field farm. Manage your store and staff. Adopt dogs. A cozy open world simulator game.
+
+<iframe width="750" height="422" src="https://www.youtube.com/embed/Kc87pn0UBnQ" title="Jogo BR Caldo de Cana, Pastel e Espetinho - Brazilian Street Food Simulator Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+{% projectLinks %}
+
+Brazilian Street Food Simulator is an open world street food simulator where you are free to do whatever you want in 1998 Brazil, the Brazilian way (the "jeitinho brasileiro"), with places, flora and fauna typical from Brazil.
+
+Start broke, with nothing, build makeshift contraptions ("gambiarras") and sell sugarcane juice, meat skewers, tapioca and popcorn. Sell on an empty lot, on the street, at street fairs, in front of the school or the airport, at Brazilian festivals and festivities, and even by the roadside, to truckers.
+
+Buy typical Brazilian machines, equipment and vehicles and grow your business until you become a street food tycoon with staff, your own shop and your own sugarcane plantation with your own tractor.
+
+A game with lots of dogs, muggings and even health inspections! On top of that, there are over 100 themed payphone cards for you to collect! No time pressure, a cozy and wholesome gaming experience!
+
+Solo developer, Alfred Reinold Baudisch (Pardall), passionate about Brazilian food, culture and wildlife, and about Nintendo 64 graphics.
+
+Sugarcane juice the Brazilian way: scrape the cane, pull the cord on the engine, press the cane and fold the pressed cane to run it through again. Start with a makeshift contraption ("gambiarra") made from a wooden stick, use the hand-cranked mill, or rig a gambiarra with the mill on a tractor, make money and buy a typical Brazilian gasoline or electric cane mill. Sell sugarcane juice plain, with lime or with ginger, and even all-you-can-drink sugarcane juice.
+
+* Brazilian Gambiarras = Makeshift contraptions
+
+Set up your stall and sell wherever you like: from a cart, from the Kombosa (Camper van), at the weekly street fair, at Brazilian festivals and festivities, from a trailer, by the roadside, in front of the airport, out on the farm.
+
+Cook it all the Brazilian way: fry pastel, flip tapioca, grill meat skewers over a makeshift brick barbecue and turn the crank on the popcorn pot.
+
+A bee in the juice jug, a kissing bug in the cane, the health inspection showing up and motorcycle muggers at night. Get your license, keep your stall clean and stash your cash.
+
+Hire staff, customize the Kombosa (Camper van) with your brand, tow the trailer and open your own snack bar, have your own sugarcane field out on the farm, have cars and trucks, and even your very own tractor.
+
+The dogs are the stars of the show! Dogs everywhere! Adopt dogs and pick which one follows you around each day.
+
+An open world full of secrets for you to find. Unlock over 100 themed collectible payphone cards.
+
+## Original description and trailer
+
 Experience the dynamics of preparing Brazilian Street Food, such as Sugar Cane Juice, Pastel, and Tapioca. Play around with typical equipment, vehicles and processes from Brazilian street vendors. A casual simulator game without time pressure ([Steam Page](https://store.steampowered.com/app/2125110/Brazilian_Street_Food_Simulator/?utm_source=alfredbaudisch&utm_campaign=project_page)).
 
 <iframe width="750" height="422" src="https://www.youtube.com/embed/qjL1q7c5I3s" title="Jogo BR Caldo de Cana, Pastel e Espetinho - Brazilian Street Food Simulator Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-## Your Opportunity to Virtually Experience Brazilian Street Food as a Street Vendor
+### Your Opportunity to Virtually Experience Brazilian Street Food as a Street Vendor
 
 Play around with the different dynamics of preparing Brazilian Street Food, such as Sugar Cane Juice, Pastel, and Tapioca. Play around with typical equipment and processes from Brazilian street vendors. **A casual and relaxing simulator game**, without time pressure.
 
@@ -48,10 +83,6 @@ The game is in development. [**Wishlist on Steam**](https://store.steampowered.c
 Receive a Steam key when [you buy from Itch](https://alfredbaudisch.itch.io/brazilian-street-food-simulator) on launch.
 
 [![](/media/wp-content/2022/08/SteamWidgetPrint.png)](https://store.steampowered.com/app/2125110?utm_source=alfredbaudisch&utm_campaign=project_page)
-
-## Be Notified and Get Special Discounts
-
-You can **sign up to the [game newslette](https://pardallgames.com)**[r](https://pardallgames.com) to receive first hand news about the Demo, **Special Discounts** and Launch.
 
 ## Solo Indie Game
 
