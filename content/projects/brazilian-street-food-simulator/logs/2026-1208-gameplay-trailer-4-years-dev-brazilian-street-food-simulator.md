@@ -11,11 +11,11 @@ featuredImage: "/media/projects/brazilian-street-food-simulator/brfoosim-thumb-f
 featuredImageThumb: "/media/projects/brazilian-street-food-simulator/brfoosim-thumb-feira-de-rua-thumb.jpg"
 ---
 
-Gameplay and graphics reveal after 4 years in silent development! The gameplayer trailer of Brazilian Street Food Simulator is out!
-
-Brazilian Street Food Simulator is also now an open world game. Start broke in a back alley and become a street food tycoon: squeeze sugarcane juice, fry pastel, grill skewers on the streets, roadside, street markets and Brazilian festivals. Grow with a camper van, your own cane field farm. Manage your store and staff. Adopt dogs. A cozy open world simulator game.
+Gameplay and graphics reveal after 4 years in silent development! Brazilian Street Food Simulator is now an open world game. Start broke in a back alley and become a street food tycoon: squeeze sugarcane juice, fry pastel, grill skewers on the streets, roadside, street markets and Brazilian festivals. Grow with a camper van, your own cane field farm. Manage your store and staff. Adopt dogs. A cozy open world simulator game.
 
 The graphics and visuals are inspired by Final Fantasy VII (PS1) and the classics of Nintendo 64 such as Banjo-Kazooie and Conker's Bad Fur Day.
+
+The gameplay trailer of Brazilian Street Food Simulator is out for the first time since 2022, when I first revealed the game.
 
 <iframe width="750" height="422" src="https://www.youtube.com/embed/Kc87pn0UBnQ" title="Jogo BR Caldo de Cana, Pastel e Espetinho - Brazilian Street Food Simulator Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
